@@ -1,0 +1,16 @@
+{
+  "name": "miniblox-discord-bridge",
+  "version": "1.0.0",
+  "description": "Двусторонний мост чата между Miniblox и Discord",
+  "main": "bridge.js",
+  "scripts": {
+    "start": "node bridge.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "ws": "^8.16.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
